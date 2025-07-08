@@ -132,7 +132,7 @@ include('CommonFiles/session.php');
 
 
         code=[];
-        code.push(`const elements = document.querySelectorAll(".x1dm5mii.x16mil14.xiojian.x1yutycm.x1lliihq.x193iq5w.xh8yej3");
+        code.push(`const elements = document.querySelectorAll(".x1qnrgzn.x1cek8b2.xb10e19.x19rwo8q.x1lliihq.x193iq5w.xh8yej3");
 elements[0].parentElement.parentElement.classList.add("MainScroll");
 visits = [];
 function scrollToBottom(containerSelector) {
@@ -150,11 +150,11 @@ function scrollToBottom(containerSelector) {
   function scrollDown() {
     container.scrollBy({ top: 100 });
     const username = Array.from(
-      container.querySelectorAll(".x9f619.xjbqb8w.x78zum5.x168nmei.x13lgxp2.x5pf9jr.xo71vjh.x1uhb9sk.x1plvlek.xryxfnj.x1c4vz4f.x2lah0s.x1q0g3np.xqjyukv.x6s0dn4.x1oa3qoh.x1nhvcw1")
+      container.querySelectorAll(".x9f619.xjbqb8w.x78zum5.x15mokao.x1ga7v0g.x16uus16.xbiv7yw.x1uhb9sk.x1plvlek.xryxfnj.x1c4vz4f.x2lah0s.x1q0g3np.xqjyukv.x6s0dn4.x1oa3qoh.x1nhvcw1")
     );
 
     const name = Array.from(
-      container.querySelectorAll(".x1lliihq.x1plvlek.xryxfnj.x1n2onr6.x193iq5w.xeuugli.x1fj9vlw.x13faqbe.x1vvkbs.x1s928wv.xhkezso.x1gmr53x.x1cpjm7i.x1fgarty.x1943h6x.x1i0vuye.xvs91rp.xo1l8bm.x1roi4f4.x10wh9bi.x1wdrske.x8viiok.x18hxmgj")
+      container.querySelectorAll(".x1lliihq.x193iq5w.x6ikm8r.x10wlt62.xlyipyv.xuxw1ft")
     );
     const usernamesval = username.map((username) =>
       username.textContent.trim()
